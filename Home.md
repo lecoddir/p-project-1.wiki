@@ -2,9 +2,11 @@
 
 가천대학교 AI P-실무프로젝트 1조의 대화 맥락 지도다. 같은 대화에서 앞서 정한 조건이나 계산을 다시 쓸 때 그 출처로 돌아갈 수 있게 한다. 질문에 답한 후 GASP v2.1 Full이 직접 참조한 과거 문답을 판정하고, 화면은 그 관계를 방향 그래프로 보여준다.
 
+[시연 서비스 열기](https://211.233.194.8)에서 별도 설치나 초대코드 없이 가입할 수 있다. 발표와 평가 기간에 운영한다. [최종 가입 화면과 이용 방법](https://github.com/lecoddir/p-project-1/wiki/User-Guide)
+
 처음 방문하면 시스템 구조의 그림을 본 뒤 공식 성능 비교와 실사용 평가를 읽는 순서를 권한다. 고정 Q/A 100세션의 공식 Micro F1은 63.375646%이며 소규모 실제 대화 결과는 별도의 실험이다. 로그인·대화 저장·부모 수정·첨부파일·복원은 실제 서비스에 구현되어 있다.
 
-![복원 후 재로그인한 합성 계정의 실제 화면](https://raw.githubusercontent.com/lecoddir/p-project-1/main/docs/images/after-restore.png)
+![배포된 LinkToMap 로그인 화면](https://raw.githubusercontent.com/lecoddir/p-project-1/main/docs/images/final-login.png)
 
 **프로젝트 소개**
 
